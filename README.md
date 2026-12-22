@@ -11,16 +11,16 @@ docker pull ghcr.io/creling/ai-security-labs:20261222
 docker run --rm ghcr.io/creling/ai-security-labs:20261222 lab --list
 ```
 
-**有 NVIDIA GPU**　请先确保宿主机已安装兼容的 NVIDIA 驱动，并通过 NVIDIA Container Toolkit 为 Docker 启用 GPU。运行第 5 章的小规模示例，验证模型查询与蒸馏训练。成功时会显示 `CH5.1 SMOKE PASS`。
+**有 NVIDIA GPU**　请先确保宿主机已安装兼容的 NVIDIA 驱动，并通过 NVIDIA Container Toolkit 为 Docker 启用 GPU。运行第 5 章的小规模示例，验证模型查询与蒸馏训练。成功时会显示 `Exp5.1 SMOKE PASS`。
 
 ```bash
-docker run --rm --gpus all ghcr.io/creling/ai-security-labs:20261222 lab CH5.1 --smoke
+docker run --rm --gpus all ghcr.io/creling/ai-security-labs:20261222 lab Exp5.1 --smoke
 ```
 
-**仅有 CPU**　可以运行第 7 章的主动遗忘实验，比较梯度回退和 Hessian 近似方法。成功时会显示 `CH7.2 CPU smoke PASS`。
+**仅有 CPU**　可以运行第 7 章的主动遗忘实验，比较梯度回退和 Hessian 近似方法。成功时会显示 `Exp7.2 CPU smoke PASS`。
 
 ```bash
-docker run --rm ghcr.io/creling/ai-security-labs:20261222 lab CH7.2 --smoke
+docker run --rm ghcr.io/creling/ai-security-labs:20261222 lab Exp7.2 --smoke
 ```
 
 ## 按章节查找实验
