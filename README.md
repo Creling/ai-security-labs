@@ -43,7 +43,7 @@ docker run --rm ghcr.io/creling/ai-security-labs:20261222 lab CH7.2 --smoke
 docker run -it --name ai-security-labs --gpus all ghcr.io/creling/ai-security-labs:20261222 bash
 ```
 
-在容器内，使用 `lab` 从任意目录调用实验。以 CH5.1 为例，先查看实验说明，再按说明选择完整运行参数。
+在容器内，使用 `lab` 从任意目录调用实验。以 Exp5.1 为例，先查看实验说明，再按说明选择完整运行参数。
 
 ```bash
 cd /opt/projects/CH5/Exp5.1
